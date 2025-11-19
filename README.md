@@ -24,12 +24,8 @@ cp .env.example .env
 # Edit .env and add your GEMINI_API_KEY
 ```
 
-### 3. Create Database
-```bash
-.venv/bin/python src/data_processing/setup_database.py
-```
-
-### 4. Run the Application
+### 3. Run the Application
+(Database is created automatically on first run)
 
 **Option A: Using Streamlit directly**
 ```bash
@@ -41,8 +37,10 @@ cp .env.example .env
 .venv/bin/python run_app.py
 ```
 
-### 5. Open Browser
+### 4. Open Browser
 Navigate to `http://localhost:8501`
+
+**Note:** The SQLite database will be automatically created from CSV files on the first run. This is a one-time setup that takes a few seconds.
 
 ## Example Queries
 
