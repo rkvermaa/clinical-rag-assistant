@@ -13,32 +13,45 @@ A GenAI-powered Clinical RAG (Retrieval Augmented Generation) system for health 
 
 ## Quick Start
 
-### 1. Install Dependencies
+### 1. Clone the Repository
+```bash
+git clone https://github.com/rkvermaa/clinical-rag-assistant.git
+cd clinical-rag-assistant
+```
+
+### 2. Install Dependencies
 ```bash
 uv sync
 ```
 
-### 2. Set Up Environment
+### 3. Get Gemini API Key
+1. Go to [Google AI Studio](https://makersuite.google.com/app/apikey)
+2. Click "Create API Key"
+3. Copy your API key
+
+### 4. Set Up Environment
 ```bash
 cp .env.example .env
-# Edit .env and add your GEMINI_API_KEY
 ```
 
-### 3. Run the Application
-(Database is created automatically on first run)
+Edit the `.env` file and add your API key:
+```
+GEMINI_API_KEY=your_api_key_here
+GEMINI_MODEL=gemini-flash-latest
+```
 
-**Option A: Using Streamlit directly**
+### 5. Run the Application
+```bash
+python run_app.py
+```
+
+Or alternatively:
 ```bash
 .venv/bin/streamlit run src/ui/app.py
 ```
 
-**Option B: Using run script**
-```bash
-.venv/bin/python run_app.py
-```
-
-### 4. Open Browser
-Navigate to `http://localhost:8501`
+### 6. Open Browser
+The app will automatically open at `http://localhost:8501`
 
 **Note:** The SQLite database will be automatically created from CSV files on the first run. This is a one-time setup that takes a few seconds.
 
