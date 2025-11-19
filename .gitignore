@@ -46,21 +46,10 @@ uv.lock
 .ipynb_checkpoints/
 *.ipynb
 
-# Model files & artifacts
-models/
-*.bin
-*.safetensors
-*.gguf
-*.pt
-*.pth
-checkpoints/
-
-# Vector stores & databases
-*.faiss
+# SQLite Database (generated from CSV)
 *.db
 *.sqlite
-chroma_db/
-vector_store/
+data/clinical_data.db
 
 # Logs
 logs/
@@ -75,10 +64,21 @@ tmp/
 temp/
 *.tmp
 
-# Keep data folder but ignore large files
-data/*.parquet
-data/*.pkl
-data/*.pickle
+# Documentation artifacts (keep only README.md)
+implementation_document/
 
-# Documentation artifacts (keep only implementation.md)
-# DO NOT ignore implementation.md - it's the main tracking document
+# Test scripts
+test_database.py
+
+# Old unused files (if they exist)
+main.py
+
+# ChromaDB (not used)
+chroma_db/
+
+# Office temp files
+.~lock.*
+*.docx#
+
+# Config files (generated)
+config/
